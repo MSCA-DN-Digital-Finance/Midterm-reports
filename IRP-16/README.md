@@ -5,7 +5,7 @@
 - **Doctoral candidate** · Jens Reil
 - **Affiliation** · Bern University of Applied Sciences (BFH)
 
-Paper catalogue snapshot dated 24 November 2026. [MSCA research profile](https://msca-dn-digital-finance.github.io/irps/irp-16.html)
+Paper catalogue snapshot dated 7 December 2026. [MSCA research profile](https://msca-dn-digital-finance.github.io/irps/irp-16.html)
 
 ## Research interests
 
@@ -16,6 +16,12 @@ The project evaluates whether established explainable AI methods help users inte
 ## Publications
 
 <!-- BEGIN MSCA PUBLICATIONS -->
+
+- **Applications of interpretable and explainable machine learning in insurance pricing**
+
+  Axel Pison, Marcos R. Machado Jens Reil (2026). Journal article · Discover Artificial Intelligence.
+
+  [Publisher](https://link.springer.com/article/10.1007/s44163-026-02980-9#citeas) · [DOI](https://doi.org/10.1007/s44163-026-02980-9) · [MSCA catalogue](https://msca-dn-digital-finance.github.io/Publications/#publication/applications-of-interpretable-and-explainable-machine-learning-in-insurance-pricing)
 
 - **Investigating explainable artificial intelligence in financial time series modeling**
 
