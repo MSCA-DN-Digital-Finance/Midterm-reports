@@ -5,7 +5,7 @@
 - **Doctoral candidate** · Rebecca Di Francesco
 - **Affiliation** · Bern University of Applied Sciences (BFH)
 
-Paper catalogue snapshot dated 25 November 2026. [MSCA research profile](https://msca-dn-digital-finance.github.io/irps/irp-17.html)
+Paper catalogue snapshot dated 9 December 2026. [MSCA research profile](https://msca-dn-digital-finance.github.io/irps/irp-17.html)
 
 ## Research interests
 
@@ -17,7 +17,11 @@ The project studies fair algorithm design and portfolio optimization under susta
 
 <!-- BEGIN MSCA PUBLICATIONS -->
 
-No publications are listed for this IRP.
+- **Decarbonizing the S&amp;P 500: sectoral trade-offs under tracking-error constraints**
+
+  Rebecca Di Francesco · Branka Hadji Misheva · Lucia Gomez · Adam Kurpisz (2026). Journal article · Journal of Asset Management.
+
+  [Zenodo](https://zenodo.org/records/25003271) · [DOI](https://doi.org/10.1057/s41260-026-00481-z) · [MSCA catalogue](https://msca-dn-digital-finance.github.io/Publications/#publication/zenodo-24470153)
 
 <!-- END MSCA PUBLICATIONS -->
 
@@ -25,11 +29,7 @@ No publications are listed for this IRP.
 
 <!-- BEGIN MSCA PREPRINTS -->
 
-- **Decarbonizing the S&amp;P 500: Sectoral Trade-offs Under Tracking-Error Constraints**
-
-  Rebecca Di Francesco · Branka Hadji Misheva · Lucia Gomez Teijeiro · Adam Kurpisz (2026). Preprint.
-
-  [Zenodo](https://zenodo.org/records/24470154) · [MSCA catalogue](https://msca-dn-digital-finance.github.io/Publications/#publication/zenodo-24470153)
+No preprints are listed for this IRP.
 
 <!-- END MSCA PREPRINTS -->
 

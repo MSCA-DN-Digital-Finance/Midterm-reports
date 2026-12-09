@@ -1,8 +1,8 @@
 # MSCA DIGITAL midterm reports
 
-Research interests, publications, preprints and working papers for all 17 Individual Research Projects (IRPs). Paper catalogue snapshot taken on 7 December 2026.
+Research interests, publications, preprints and working papers for all 17 Individual Research Projects (IRPs). Paper catalogue snapshot taken on 9 December 2026.
 
-The reports cover 16 publications, 13 preprints and 14 working papers from the MSCA catalogue. Shared catalogue entries appear in every associated IRP report, and the table counts them once per report.
+The reports cover 17 publications, 12 preprints and 14 working papers from the MSCA catalogue. Shared catalogue entries appear in every associated IRP report, and the table counts them once per report.
 
 Reports use catalogue types and verified classifications for selected deposits.
 
@@ -26,7 +26,7 @@ The reports link to the available Zenodo deposits. [IRP directory](https://msca-
 | [IRP-14](IRP-14/README.md) | Owen Chaffard | 1 | 1 | 3 | ❌ | ✅ |
 | [IRP-15](IRP-15/README.md) | Andrei-Theodor Ginavar | 3 | 0 | 2 | ❌ | ✅ |
 | [IRP-16](IRP-16/README.md) | Jens Reil | 2 | 0 | 4 | ❌ | ✅ |
-| [IRP-17](IRP-17/README.md) | Rebecca Di Francesco | 0 | 1 | 0 | ❌ | ✅ |
+| [IRP-17](IRP-17/README.md) | Rebecca Di Francesco | 1 | 0 | 0 | ❌ | ✅ |
 
 Industry feedback shows ❌ while pending and ✅ when received. A ✅ under Progress report means the report is available.
 
