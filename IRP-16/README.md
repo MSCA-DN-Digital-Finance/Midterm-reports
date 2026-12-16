@@ -5,7 +5,7 @@
 - **Doctoral candidate** · Jens Reil
 - **Affiliation** · Bern University of Applied Sciences (BFH)
 
-Paper catalogue snapshot dated 7 December 2026. [MSCA research profile](https://msca-dn-digital-finance.github.io/irps/irp-16.html)
+Paper catalogue snapshot dated 16 December 2026. [MSCA research profile](https://msca-dn-digital-finance.github.io/irps/irp-16.html)
 
 ## Research interests
 
@@ -28,6 +28,12 @@ The project evaluates whether established explainable AI methods help users inte
   Jens Reil · Branka H. Misheva · Lucia G. Teijeiro · Adam Kurpisz · Laura Spierdijk (2026). Journal article · Artificial Intelligence Review.
 
   [Zenodo](https://zenodo.org/records/24165806) · [DOI](https://doi.org/10.1007/s10462-026-11745-w) · [MSCA catalogue](https://msca-dn-digital-finance.github.io/Publications/#publication/zenodo-24165805)
+
+- **ReSHAP: A Redundancy-Weighted Generalization of Shapley Attribution - Extended Version**
+
+  Adam Kurpisz · Jens Reil · Lucia Gomez · Branka Hadji Misheva (2026). Other catalogue entry.
+
+  [Zenodo](https://zenodo.org/records/25227959) · [MSCA catalogue](https://msca-dn-digital-finance.github.io/Publications/#publication/zenodo-25227958)
 
 <!-- END MSCA PUBLICATIONS -->
 
